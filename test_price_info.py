@@ -9,4 +9,4 @@ def test_total_cost_shopping():
 def test_cost_of_fruits():
     expected = 2.70 * 3 
     result = prinfo.cost_of_fruits("pineapple", 3)
-    assert(result == expected)
+    assert(result == round(expected, 2))
